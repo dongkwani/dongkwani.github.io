@@ -255,16 +255,19 @@ h2 {
   background-color: var(--highlight-bg);
 }
 
-.paper-media,
-.misc-badge {
-  padding: 16px;
+.paper-media {
+  padding: 6px 16px;
 }
 
 .misc-badge {
+  padding: 16px;
   text-align: center;
 }
 
-.paper-info,
+.paper-info {
+  padding: 4px 8px;
+}
+
 .misc-links {
   padding: 8px;
 }
@@ -325,6 +328,11 @@ h2 {
   width: 100%;
   height: auto;
   display: block;
+}
+
+.paper-media > img {
+  max-height: 112px;
+  object-fit: contain;
 }
 
 .one video {
@@ -394,12 +402,22 @@ h2 {
     grid-template-columns: 124px minmax(0, 1fr);
   }
 
-  .paper-media,
+  .paper-media {
+    padding: 6px 8px 6px 12px;
+  }
+
+  .paper-media > img {
+    max-height: 84px;
+  }
+
   .misc-badge {
     padding: 12px 8px 12px 12px;
   }
 
-  .paper-info,
+  .paper-info {
+    padding: 4px 12px 4px 6px;
+  }
+
   .misc-links {
     padding: 10px 12px 10px 6px;
   }
